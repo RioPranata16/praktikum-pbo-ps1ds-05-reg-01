@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil Eksperimen Model</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Hasil Eksperimen Model</h1>
+    <h2>Perbandingan Model Klasifikasi</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th rowspan="2">Model</th>
+                <th colspan="3">Metrik Evaluasi (%)</th>
+            </tr>
+            <tr>
+                <th>Akurasi</th>
+                <th>Presisi</th>
+                <th>Recall</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>Logistic Regression</td><td>82</td><td>80</td><td>78</td></tr>
+            <tr><td>Decision Tree</td><td>85</td><td>83</td><td>84</td></tr>
+            <tr id="model-terbaik-baris"><td>Random Forest</td><td>91</td><td>90</td><td>89</td></tr>
+        </tbody>
+    </table>
+
+    <h3>Kesimpulan</h3>
+    <ul>
+        <li>Random Forest adalah model <span class="tanda-terbaik">terbaik</span> dengan akurasi 91%.</li>
+        <li>Logistic Regression memiliki recall terendah, yaitu 78%.</li>
+    </ul>
+
+    <p><a href="https://scikit-learn.org" target="_blank" rel="noopener">Dokumentasi scikit-learn</a></p>
+
+    <div class="kotak-form">
+        <h3>Cari Model</h3>
+        <form action="#" method="POST">
+            <div class="baris">
+                <label for="nama-model">Nama Model:</label>
+                <input type="text" id="nama-model" name="nama_model" placeholder="Contoh: Random Forest">
+            </div>
+
+            <fieldset class="baris">
+                <legend>Pilih Metrik</legend>
+                <input type="radio" id="metrik-akurasi" name="metrik" value="akurasi">
+                <label for="metrik-akurasi">Akurasi</label>
+                <input type="radio" id="metrik-presisi" name="metrik" value="presisi">
+                <label for="metrik-presisi">Presisi</label>
+                <input type="radio" id="metrik-recall" name="metrik" value="recall">
+                <label for="metrik-recall">Recall</label>
+            </fieldset>
+
+            <div class="baris">
+                <label for="jenis-data">Jenis Data:</label>
+                <select id="jenis-data" name="jenis_data">
+                    <option value="training">Training</option>
+                    <option value="validasi">Validasi</option>
+                    <option value="testing" selected>Testing</option>
+                </select>
+            </div>
+
+            <button type="reset">Reset</button>
+            <button type="submit">Kirim</button>
+        </form>
+    </div>
+
+    <h3>Hasil JavaScript</h3>
+    <p id="hasil-rata-rata"></p>
+    <p id="hasil-model-terbaik"></p>
+
+    <script>
+        // 1. Array akurasi tiga model
+        var daftarAkurasi = [82, 85, 91];
+
+        // 2. Fungsi rata-rata memakai perulangan
+        function hitungRataRata(angka) {
+            var total = 0;
+            for (var i = 0; i < angka.length; i++) {
+                total += angka[i];
+            }
+            return total / angka.length;
+        }
+
+        // 4. Objek model terbaik
+        var modelTerbaik = { nama: "Random Forest", akurasi: 91 };
+
+        // 3 & 4. Tampilkan di halaman
+        var rataRata = hitungRataRata(daftarAkurasi);
+        document.getElementById("hasil-rata-rata").textContent = "Rata-rata akurasi: " + rataRata + "%";
+        document.getElementById("hasil-model-terbaik").textContent = "Model terbaik: " + modelTerbaik.nama;
+
+        // Tampil juga di Console
+        console.log("Rata-rata akurasi:", rataRata);
+        console.log("Model terbaik:", modelTerbaik.nama);
+    </script>
+</body>
+</html>

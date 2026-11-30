@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Modul 11 - Rio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <h6>Heading 6</h6>
+    <hr>
+
+    <h2>Hyperlink</h2>
+    <a href="https://www.wikipedia.org" target="_blank">Buka Wikipedia</a>
+    <hr>
+
+    <h2>Tabel HTML</h2>
+    <table border="1">
+        <tr><th colspan="3">Profil Mahasiswa</th></tr>
+        <tr><th>Nama Lengkap</th><th>Tempat Lahir</th><th>Umur</th></tr>
+        <tr><td rowspan="2">I Kadek Rio Adi Pranata Kusuma</td><td>Tabanan</td><td>21</td></tr>
+        <tr><td colspan="2">Mahasiswa Sains Data - 103132400029</td></tr>
+    </table>
+    <hr>
+
+    <h2>Image HTML</h2>
+    <img src="images/gambar.jpg" width="300" alt="Bunga Dahlia">
+    <hr>
+
+    <h2>Audio HTML</h2>
+    <audio controls>
+        <source src="audio/lagu.mp3" type="audio/mpeg">
+        Browser tidak mendukung audio.
+    </audio>
+    <hr>
+
+    <h2>Video HTML</h2>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/7-6zKnLlt8Q"
+        title="Video Dahlia" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <hr>
+
+    <h1>Formulir Pendaftaran Praktikan</h1>
+    <form action="#" method="POST">
+        <div class="form-group">
+            <label for="nama_id">Nama:</label>
+            <input type="text" name="nama_input" id="nama_id" placeholder="Input Nama" value="Praktikan" readonly>
+        </div>
+        <div class="form-group">
+            <label for="uname_id">Username:</label>
+            <input type="text" name="uname_input" id="uname_id" placeholder="Input Username" value="Praktikum" disabled>
+        </div>
+        <div class="form-group">
+            <label for="password_id">Password:</label>
+            <input type="password" name="password_input" id="password_id" placeholder="Input Password">
+        </div>
+        <div class="form-group">
+            <label for="email_id">Email:</label>
+            <input type="email" name="email_input" id="email_id" placeholder="Input Email">
+        </div>
+        <fieldset>
+            <legend>Jenis Kelamin</legend>
+            <div><input type="radio" name="jk_input" id="pria" value="Pria"> <label for="pria">Pria</label></div>
+            <div><input type="radio" name="jk_input" id="wanita" value="Wanita"> <label for="wanita">Wanita</label></div>
+        </fieldset>
+        <fieldset>
+            <legend>Hobi</legend>
+            <div><input type="checkbox" name="hobi_input" id="membaca" value="Membaca"> <label for="membaca">Membaca</label></div>
+            <div><input type="checkbox" name="hobi_input" id="futsal" value="Futsal"> <label for="futsal">Futsal</label></div>
+            <div><input type="checkbox" name="hobi_input" id="musik" value="Musik"> <label for="musik">Musik</label></div>
+        </fieldset>
+        <div class="form-group">
+            <label for="jp_id">Jenjang Pendidikan:</label>
+            <select name="jp_input" id="jp_id">
+                <option value="" selected>------Pilih------</option>
+                <option value="D3">Tamat D3</option>
+                <option value="S1">Tamat S1</option>
+                <option value="S2">Tamat S2</option>
+                <option value="S3">Tamat S3</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="kritik_saran">Kritik &amp; Saran:</label>
+            <textarea id="kritik_saran" name="kritik_saran" rows="4"></textarea>
+        </div>
+        <button type="reset" class="btn-cancel">Cancel</button>
+        <button type="submit" class="btn-submit">Submit</button>
+    </form>
+    <hr>
+
+    <h2>Contoh Selector CSS</h2>
+    <p>Paragraf ini memakai selector elemen.</p>
+    <p id="para1">Paragraf ini memakai selector ID.</p>
+    <p class="center">Paragraf ini memakai selector class.</p>
+    <p class="example">Paragraf ini contoh pengaturan font.</p>
+    <hr>
+
+    <h2>List of Property</h2>
+    <ol type="1">
+        <li>Indoor
+            <ul type="circle"><li>Meja Belajar</li></ul>
+            <ul type="disc"><li>Karpet</li></ul>
+            <ul type="square"><li>Jam Dinding</li></ul>
+            <ul type="none"><li>Cermin</li></ul>
+        </li>
+        <li>Outdoor
+            <ol type="A"><li>Gazebo</li></ol>
+            <ol type="a"><li>Pot Bunga</li></ol>
+            <ol type="I"><li>Ayunan Jaring</li></ol>
+            <ol type="i"><li>Lampu Hias</li></ol>
+        </li>
+    </ol>
+
+    <h3>List dengan CSS</h3>
+    <ul class="listsatu"><li>Statistika</li><li>Basis Data</li><li>Machine Learning</li></ul>
+    <ol class="listdua"><li>Pandas</li><li>NumPy</li><li>Matplotlib</li></ol>
+    <hr>
+
+    <h2>Span dan Div</h2>
+    <div class="section1">
+        <p>Bagian ini menunjukkan <span class="mark">penanda teks</span> di dalam sebuah div.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

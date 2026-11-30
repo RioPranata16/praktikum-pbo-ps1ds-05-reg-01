@@ -1,0 +1,41 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+
+/* Warna dasar */
+body { background-color: #f3f9f1; color: #1f3d2b; font-family: Verdana, sans-serif; margin: 30px; }
+
+/* Alignment */
+h1 { text-align: center; color: #1e5631; }
+h2 { text-align: left; color: #ad1457; }
+h3 { text-align: right; color: #1e5631; }
+
+/* Selector elemen, ID, class */
+p { text-align: center; color: #33691e; }
+#para1 { color: #c2185b; font-weight: bold; }
+p.center { color: #e65100; }
+
+/* Font properties */
+p.example { font-family: Georgia, serif; font-size: 22px; font-style: italic; font-weight: bold; }
+
+/* List properties */
+ul.listsatu { background-color: #fce4ec; margin: 10px 0; padding: 15px; list-style-type: square; list-style-position: inside; }
+ol.listdua { background-color: #dcedc8; padding: 15px; list-style-type: upper-alpha; list-style-position: inside; }
+
+/* Span dan div */
+.section1 { background-color: #fce4ec; padding: 15px; border-radius: 12px; }
+.mark { background-color: #1e5631; color: white; font-style: italic; font-weight: bold; padding: 4px 8px; }
+
+/* Tabel */
+table { width: 75%; margin: auto; border-collapse: collapse; background-color: white; }
+th, td { border: 1px solid #81c784; padding: 12px; text-align: center; }
+th { background-color: #c8e6c9; }
+
+/* Form */
+form { background-color: #ffffff; border: 2px solid #f48fb1; border-radius: 15px; padding: 25px; }
+.form-group, fieldset { margin-bottom: 12px; }
+input, select, textarea { padding: 7px; }
+.btn-cancel, .btn-submit { padding: 10px 22px; border: none; border-radius: 20px; }
+.btn-cancel { background-color: #f8bbd0; }
+.btn-submit { background-color: #1e5631; color: white; }
+
